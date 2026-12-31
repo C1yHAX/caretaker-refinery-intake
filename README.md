@@ -4,6 +4,8 @@
 
 [Download auf GitHub](https://github.com/C1yHAX/caretaker-refinery-intake/releases/tag/v1.0.0) · [Download auf GitLab](https://gitlab.com/c0d1ngf1eber/caretaker-refinery-intake/-/releases/v1.0.0)
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H5P82DEXYH)
+
 ## Enthaltene Änderungen
 
 - **Dieselraffinerie:** organisches Material über die bisherige Gewichtsgrenze hinaus aufnehmen.
